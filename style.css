@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: white;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+}
+
+/* ===== HEADER ===== */
+
+header {
+  padding: 14px 18px;
+  font-size: 16px;
+}
+
+header span {
+  color: #888;
+  font-weight: 700;
+}
+
+/* ===== INTRO ===== */
+
+.intro {
+  padding: 42px 18px 25px;
+}
+
+.intro h1 {
+  width: 100%;
+  font-size: 24px;
+  line-height: 1.18;
+  font-weight: 400;
+  margin-bottom: 34px;
+}
+
+.intro p {
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+/* ===== PEOPLE ===== */
+
+.people {
+  display: grid;
+  grid-template-columns: 365px 1fr;
+  padding: 0 18px 75px;
+}
+
+.photos {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 8px;
+}
+
+.photos img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #eee;
+  margin-right: -7px;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  row-gap: 36px;
+  font-size: 15px;
+  line-height: 1.45;
+  font-weight: 400;
+}
+
+.names p {
+  margin-bottom: 1px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+  background: #f4f4f4;
+  min-height: 610px;
+  padding: 85px 18px 18px;
+  position: relative;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1fr 850px;
+}
+
+.footer-empty {
+  display: block;
+}
+
+.newsletter {
+  width: 850px;
+}
+
+/* Join、Name、privacy、links を全部同じ位置に右寄せ */
+.newsletter-text,
+.form,
+.privacy,
+.footer-links {
+  margin-left: 270px;
+  width: calc(100% - 270px);
+}
+
+.newsletter-text {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 38px;
+  font-weight: 400;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input,
+button {
+  height: 44px;
+  border: 1px solid #ddd;
+  background: #eee;
+  font-size: 15px;
+  padding: 0 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+button {
+  cursor: pointer;
+  color: black;
+}
+
+.privacy {
+  color: #999;
+  font-size: 12px;
+  line-height: 1.4;
+  margin-bottom: 115px;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  color: #999;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.footer-bottom {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  color: #999;
+  font-size: 15px;
+}
+
+.legal {
+  display: flex;
+  gap: 34px;
+}
+
+/* ===== BOTTOM NAV ===== */
+
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  width: 430px;
+  height: 54px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  text-align: center;
+  font-size: 24px;
+}
+
+.bottom-nav div:first-child {
+  text-align: left;
+  padding-left: 28px;
+}
+
+.bottom-nav div:last-child {
+  text-align: right;
+  padding-right: 28px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media screen and (max-width: 768px) {
+  .intro {
+    padding: 45px 18px 30px;
+  }
+
+  .intro h1 {
+    font-size: 23px;
+  }
+
+  .intro p {
+    font-size: 15px;
+  }
+
+  .people {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .info {
+    grid-template-columns: 110px 1fr;
+    font-size: 15px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter {
+    width: 100%;
+  }
+
+  .newsletter-text,
+  .form,
+  .privacy,
+  .footer-links {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .form {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    min-height: 820px;
+  }
+
+  .bottom-nav {
+    width: 320px;
+  }
+}
